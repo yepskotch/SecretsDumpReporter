@@ -1,10 +1,8 @@
-# SecretsDump Reporter
-
-<img src="https://raw.githubusercontent.com/yepskotch/SecretsDumpReporter/main/logo-password-audit.svg" alt="SecretsDump Reporter logo" width="80" height="80">
+<h1><img src="https://raw.githubusercontent.com/yepskotch/SecretsDumpReporter/main/logo-password-audit.svg" alt="" width="32" height="32" align="absmiddle"> SecretsDump Reporter</h1>
 
 Parses the output of [Impacket](https://github.com/fortra/impacket)'s `secretsdump.py` (run with `-user-status`) and produces a self-contained HTML report and a CSV file for further analysis.
 
-![SecretsDump Reporter screenshot](https://raw.githubusercontent.com/yepskotch/SecretsDumpReporter/main/screenshot.png)
+![SecretsDump Reporter summary with sidebar navigation and password charts](https://raw.githubusercontent.com/yepskotch/SecretsDumpReporter/main/screenshot.png?v=1.4.0)
 
 ## Features
 
